@@ -1,7 +1,3 @@
-Welcome to the **ng-backend** wiki!
-
-## Setup
-
 **NOTE: this configuration must be automatically with a npm script sometime**
 
 **Manual configuration**
