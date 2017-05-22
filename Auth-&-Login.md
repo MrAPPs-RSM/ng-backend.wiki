@@ -1,5 +1,3 @@
-## Auth & Login 
-
 To define the login, you must provide the config in the *auth* key of the *app.config.ts* 
 
 You can define two input fields (like username & password, or email & password ...). 
