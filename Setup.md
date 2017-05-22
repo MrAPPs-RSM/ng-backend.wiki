@@ -51,5 +51,7 @@ export let config = {
 };
 ```
 
+The following step is login, [read docs here](https://github.com/MrAPPs-RSM/ng-backend/wiki/Auth-&-Login)
+
 
 
