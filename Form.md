@@ -2,30 +2,47 @@
 
 | Name                 | Type    | Required | Description                                                                                                                                                                       |
 |----------------------|---------|----------|-------------------------------------------------------------|
-| fields               | Array   | yes      | Array that contains all the fields that the form must render|  
+| fields               | Array   | yes      | Array that contains all the fields that the form must render|
+| options              | Object  | no       | Basic options of the form                                   | 
+| options.submitLabel  | string  | no       | Label of the submit button of the form (default: "Save"     |  
 
 **Field params**   
 
-| Name                 | Type            | Required | Available values                                                         | Description                                                                             |
-|----------------------|-----------------|----------|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| type                 | string          | yes      | (**text**)[https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#text], (**email**)[https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#email], (**checkbox**)[https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#checkbox], (**select**)[https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#select], (**date**), **date_range**, **password** | Defines the input type of the form field                                  |
-| key                  | string          | yes      |                                                                          | Key that identifies that field in the form                                              |
-| label                | string          | yes      |                                                                          | Label                                                                                   |
-| placeholder          | string          | no       |                                                                          | Placeholder                                                                             |
-| value                | string,  number | no       |                                                                          | Input value                                                                             |
-| description          | string          | no       |                                                                          | Description of the field                                                                |
-| class                | string          | no       |                                                                          | Css class of the field                                                                  |
-| validators           | Object          | no       |                                                                          | Object that handle controls to evaluate the field in the form                           |
-| validators.required  | boolean         | no       | true, false                                                              | Defines if that field is required or not                                                |
-| validators.minLength | number          | no       |                                                                          | Only available for type text and email, defines a minLength                             |
-| validators.maxLength | number          | no       |                                                                          | Only available for type text and email, defines a maxLength                             |
-| validator.pattern    | string          | no       |                                                                          | Only available for type text and email, defines a pattern that input value must respect |
-| validator.min        | number          | no       |                                                                          | Only available for type number, defines a min number                                    |
-| validator.max        | number          | no       |                                                                          | Only available for type number, defines a max number                                    |     
+| Name                 | Type            | Required | Description                                                                             |
+|----------------------|-----------------|----------|----------------------------------------|
+| type                 | string          | yes      | Defines the input type of the form field                                  |
+| key                  | string          | yes      | Key that identifies that field in the form                                            
+| label                | string          | yes      | Label                                                                                  
+| placeholder          | string          | no       | Placeholder                                                                             
+| value                | string,  number | no       | Input value                                                                             |
+| description          | string          | no       | Description of the field                                                                
+| class                | string          | no       | Css class of the field                                                                  
+| validators           | Object          | no       | Object that handle controls to evaluate the field in the form                           |
+| validators.required  | boolean         | no       | Defines if that field is required or not                                                
+| validators.minLength | number          | no       | Only available for type text and email, defines a minLength                             
+| validators.maxLength | number          | no       | Only available for type text and email, defines a maxLength                             
+| validator.pattern    | string          | no       | Only available for type text and email, defines a pattern that input value must respect |
+| validator.min        | number          | no       | Only available for type number, defines a min number                                   
+| validator.max        | number          | no       | Only available for type number, defines a max number                                    |     
 
 ## Form field types
 
 Every type has the default options of the above table, and for some types it's possible to define other properties
+
+* [**Text**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#text)
+* [**Email**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#email)
+* [**CheckBox**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#checkbox)
+* [**Select**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#select)
+* [**Date Picker**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#date-picker)
+* [**Date Range Picker**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#date-range-picker)
+* [**Password**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#password)
+* [**Lat & Lng Picker**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#latitudine-and-longitude)
+* [**File upload**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#file-upload)
+* [**List details**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#list-details)
+
+
+
+***
 
 ### Text
 
@@ -49,6 +66,7 @@ Example:
 	}
 }
 ```
+***
 
 ### Textarea
 
@@ -80,6 +98,7 @@ Example:
 	}
 }
 ```
+***
 
 ### Url
 
@@ -102,6 +121,7 @@ Example:
 }
 ```
 
+***
 
 ### Number
 
@@ -125,6 +145,8 @@ Example:
 }
 ```
 
+***
+
 ### Email
 
 *Type* : **email** 
@@ -143,6 +165,8 @@ Example:
 	}
 }
 ```
+
+***
 
 ### Password
 
@@ -182,6 +206,8 @@ Example:
 }
 ```
 
+***
+
 ### Checkbox
 
 *Type* : **checkbox**
@@ -205,6 +231,8 @@ Example
 	"disabled": false
 }
 ```
+
+***
 
 ### Date picker
 
@@ -235,6 +263,8 @@ Example:
   }
 }
 ```
+
+***
 
 ### Date range picker
 
@@ -276,6 +306,8 @@ Example:
   "type": "date_range"
 }
 ```
+
+***
 
 ### Select
 
@@ -333,6 +365,8 @@ Example:
 	}
 }
 ```
+
+***
 
 ### Latitude and Longitude
 
@@ -408,6 +442,8 @@ Example:
 }
 ```
 
+***
+
 ### File upload 
 
 Type: **file**
@@ -457,6 +493,8 @@ Example:
   }
 }
 ```
+
+***
 
 ### List details
 
@@ -528,3 +566,4 @@ Example:
   }
 }
 ```
+
