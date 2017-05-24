@@ -39,6 +39,8 @@ Every type has the default options of the above table, and for some types it's p
 * [**Lat & Lng Picker**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#latitudine-and-longitude)
 * [**File upload**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#file-upload)
 * [**List details**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#list-details)
+* [**Calendar**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#calendar)
+
 
 
 
@@ -564,6 +566,76 @@ Example:
       }
     ]
   }
+}
+```
+
+***
+
+### Calendar
+
+Type: **calendar**
+
+The calendar component, allows to create default (pre-defined) events for dates.
+
+Options:
+
+| Name                    | Type           | Required | Description                                                                                |
+|-------------------------|----------------|----------|----------------------------------------------------------|
+| options                 | Object         | no       | Calendar options                                                                          
+| options.eventIcon       | string         | no       | Icon that identifies all the events in the calendar view                                  
+| options.labels          | Object         | no       | Labels                                                                                    
+| options.labels.previous | string         | no       | Label for previous button (month pagination)                                               | options.labels.today    | string         | no       | Label for today button (month pagination)
+| options.labels.next     | string         | no       | Label for next button (month pagination)  
+| options.labels.add      | string         | no       | Label for add button (event actions) 
+| options.labels.confirm  | string         | no       | Label for confirm button (event actions)     
+| options.labels.dismiss  | string         | no       | Label for dismiss button (event actions)  
+| options.labels.clear    | string         | no       | Label for clear events button (event actions)   
+
+  
+   
+
+
+TODO add select options                                        
+
+Example:
+
+```json
+{
+  "options": {
+    "eventIcon": "fa fa-trash",
+    "selectOptions": [
+      {
+        "id": 1,
+        "text": "Plastic"
+      },
+      {
+        "id": 2,
+        "text": "Paper"
+      },
+      {
+        "id": 3,
+        "text": "Glass"
+      }
+    ],
+    "eventColors": {
+      "1": {
+        "primary": "#e85656",
+        "secondary": "#FAE3E3"
+      },
+      "2": {
+        "primary": "#209e91",
+        "secondary": "#D1E8FF"
+      },
+      "3": {
+        "primary": "#2dacd1",
+        "secondary": "#D1E8FF"
+      }
+    },
+    "multipleSelect": true
+  },
+  "key": "calendar",
+  "type": "calendar",
+  "label": "Calendar"
 }
 ```
 
