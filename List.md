@@ -42,7 +42,7 @@ You can set these endpoint under the **api** option. Like this:
 
 In this case, the base url is **/users**. So the list will load data fetched from **GET /users**. 
 
-If the **add** button is clicked, the component under **/users/create** will be rendered (obviously you have to define it somewhere in your [setup JSON](https://github.com/MrAPPs-RSM/ng-backend/wiki/Setup).
+If the **add** button is clicked, the component under **/users/create** will be rendered (obviously you have to define it somewhere in your [setup JSON](https://github.com/MrAPPs-RSM/ng-backend/wiki/Sidebar,-menu,-pages).
 
 The same occurs when the **edit** button is clicked, loading the component under **/users/edit/:id**
 
