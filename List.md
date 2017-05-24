@@ -1,13 +1,19 @@
 **Table params**
 
-| Name                | Type    | Required | Description                                         |
-|---------------------|---------|----------|-----------------------------------------------------|
-| table               | Object  | yes      | Table object that defines its structure             |
-| table.actions       | Object  | yes      | Actions object that defines table possible actions  |
-| actions.columnTitle | string  | yes      | Column title                                        |
-| actions.position    | string  | yes      | Defines where to show table actions (left or right) |
-| actions.add         | boolean | yes      | Enable/disable add action                           |
-| actions.edit        | boolean | yes      | Enable/disable edit action                          |
+| Name                  | Type    | Required | Description                                         |
+|-----------------------|---------|----------|-----------------------------------------------------|
+| table                 | Object  | yes      | Table object that defines its structure             |
+| table.actions         | Object  | yes      | Actions object that defines table possible actions  |
+| actions.columnTitle   | string  | yes      | Column title                                        |
+| actions.position      | string  | yes      | Defines where to show table actions (left or right) |
+| actions.add           | Object  | yes      | Object for add config                               |
+| actions.add.enable    | boolean | yes      | Enable/disable add action                           |
+| actions.add.path      | string  | yes      | Path to add component                               |
+| actions.edit          | Object  | yes      | Object for edit config                              |
+| actions.edit.enable   | boolean | yes      | Enable/disable add action                           |
+| actions.edit.path     | string  | yes      | Path to edit component                              |
+| actions.delete        | Object  | yes      | Object for delete config                            |
+| actions.delete.enable | boolean | yes      | Enable/disable delete action                        |
 | table.columns       | Array   | yes      | Structure of the table columns                      |
 | table.columns[KEY]  | string  | yes      | Key name of the field                               |
 
@@ -22,32 +28,6 @@
 | filter.config              | Object          | no       | Required only if filter.type = list                                                                                                                    |
 | filter.config.selectText   | string          | no       | Select placeholder where no value is selected                                                                                                          |
 | filter.config.dataEndpoint | string          | no       | Data endpoint (full url) to call to retrieve data to populate select options                                                                           |
-
-**Api**
-
-List component, will load data making a **GET** request to the defined api endpoint set in *api.name*.
-
-If actions (add, edit, delete) are enabled, you have to define also the endpoint for **add** and **edit**.
-You can set these endpoint under the **api** option. Like this:
-
-```json
-{
-  "api": {
-    "name": "users",
-    "add": "users/create",
-    "edit": "users/edit"
-  }
-}
-```
-
-In this case, the base url is **/users**. So the list will load data fetched from **GET /users**. 
-
-If the **add** button is clicked, the component under **/users/create** will be rendered (obviously you have to define it somewhere in your [setup JSON](https://github.com/MrAPPs-RSM/ng-backend/wiki/Sidebar,-menu,-pages).
-
-The same occurs when the **edit** button is clicked, loading the component under **/users/edit/:id**
-
-The **delete** action will standardly make a **DELETE** request to an url like: **/users/:id** (REST)
-
 
 Example
 
