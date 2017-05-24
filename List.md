@@ -34,8 +34,8 @@ You can set these endpoint under the **api** option. Like this:
 {
   "api": {
     "name": "users",
-    "add": "create",
-    "edit": "edit"
+    "add": "users/create",
+    "edit": "users/edit"
   }
 }
 ```
