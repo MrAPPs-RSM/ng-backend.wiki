@@ -577,7 +577,7 @@ Type: **calendar**
 
 The calendar component, allows to create default (pre-defined) events for dates.
 
-Options:
+**Options**:
 
 | Name                    | Type           | Required | Description                                                                                |
 |-------------------------|----------------|----------|----------------------------------------------------------|
@@ -591,11 +591,35 @@ Options:
 | options.labels.dismiss  | string         | no       | Label for dismiss button (event actions)  
 | options.labels.clear    | string         | no       | Label for clear events button (event actions)   
 
-  
+**Select options**
+
+| Name               | Type           | Required | Description                                                                                |
+|--------------------|----------------|----------|---------------------------------------------------------------------------------------------|
+| options.select     | Object         | no       | Calendar select event options                                                             
+| select.values      | Array | string | yes      | Array or string (full url to retrieve data) that contains the options list for the select  |
+| select.multiple    | boolean        | yes      | Defines if select can be multiple or not                                                   
+| select.placeholder | string         | no       | Placeholder                                                                                
    
+**Colors**
 
+It's also possible to define colors for events (based on their id define in select options)
 
-TODO add select options                                        
+| Name               | Type           | Required | Description                                                                                |
+|---------------------|---------------|----------|---------------------------|
+| options.eventColors | Object        | no       | Defines colors for events |  
+
+Structure: 
+
+```json
+{
+  "eventColors": {
+    "eventId": {
+      "primary": "eventColor",
+      "secondary": "iconColor"
+    }
+  }
+}
+```                                              
 
 Example:
 
