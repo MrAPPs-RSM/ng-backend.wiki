@@ -23,6 +23,32 @@
 | filter.config.selectText   | string          | no       | Select placeholder where no value is selected                                                                                                          |
 | filter.config.dataEndpoint | string          | no       | Data endpoint (full url) to call to retrieve data to populate select options                                                                           |
 
+**Api**
+
+List component, will load data making a **GET** request to the defined api endpoint set in *api.name*.
+
+If actions (add, edit, delete) are enabled, you have to define also the endpoint for **add** and **edit**.
+You can set these endpoint under the **api** option. Like this:
+
+```json
+{
+  "api": {
+    "name": "users",
+    "add": "create",
+    "edit": "edit"
+  }
+}
+```
+
+In this case, the base url is **/users**. So the list will load data fetched from **GET /users**. 
+
+If the **add** button is clicked, the component under **/users/create** will be rendered (obviously you have to define it somewhere in your [setup JSON](https://github.com/MrAPPs-RSM/ng-backend/wiki/Setup).
+
+The same occurs when the **edit** button is clicked, loading the component under **/users/edit/:id**
+
+The **delete** action will standardly make a **DELETE** request to an url like: **/users/:id** (REST)
+
+
 Example
 
 ```json
