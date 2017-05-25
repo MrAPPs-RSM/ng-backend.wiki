@@ -19,11 +19,11 @@
 
 **Column params**
 
-| Name                       | Type            | Required | Description                                                                                                                                            |
-|----------------------------|-----------------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| title                      | string          | yes      | Column title (it appears on top of the table)                                                                                                          |
-| type                       | string          | yes      | Column type (boolean, number, string)                                                                                                                  |
-| filter                     | Object | false  | no       | Column filter, if false no filter will be applied to the column. If not defined, base filter (text) will be applied                                    |
+| Name                       | Type                     | Required | Description                                                                                                                                            |
+|----------------------------|--------------------------|----------|------------------------------------------------------|
+| title                      | string                   | yes      | Column title (it appears on top of the table)        |                                                                                                    
+| type                       | string                   | yes      | Column type (boolean, number, string)                |                                                                                                                 | sort                       | boolean                  | no       | Defines if column can be sortable or not             | 
+| filter                     | **Object** or **false**  | no       | Column filter, if false no filter will be applied to the column. If not defined, base filter (text) will be applied                                    |
 | filter.type                | string          | no       | Defines the filter type if it mustn't be text. Possibile values are **checkbox** for boolean values or **list** to create a filter with a select-input.|
 | filter.config              | Object          | no       | Required only if filter.type = list                                                                                                                    |
 | filter.config.selectText   | string          | no       | Select placeholder where no value is selected                                                                                                          |
