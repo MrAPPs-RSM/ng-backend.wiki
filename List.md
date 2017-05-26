@@ -29,6 +29,16 @@
 | filter.config.selectText   | string          | no       | Select placeholder where no value is selected                                                                                                          |
 | filter.config.dataEndpoint | string          | no       | Data endpoint (full url) to call to retrieve data to populate select options                                                                           |
 
+
+**NOTE**: if you use a Select filter, the structure of the array of options must be the following: 
+
+```json
+{
+  "value": 1,
+  "title": "ID number 1"
+}
+```
+
 Example
 
 ```json
