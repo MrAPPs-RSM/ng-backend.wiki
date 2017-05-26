@@ -56,8 +56,13 @@ Example
                "title": "Active",
                "type": "boolean",
                "filter": {
-                  "type": "checkbox"
-               }
+                 "type": "checkbox",
+                 "config": {
+                   "true": "(bool)1",
+                   "false": "(bool)0",
+                   "resetText": "reset"
+                }
+              },
             },
             "age": {
                "title": "Age",
