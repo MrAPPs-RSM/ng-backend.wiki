@@ -16,6 +16,7 @@ Here are the possible options
 | params.menu.selected | boolean | no       | Defines if the page must be selected when page loads                                                                                                                              |
 | params.menu.expanded | boolean | no       | Only if type = **group**, defines if the sub-menu of the group must be expanded when page loads                                                                                   |
 | params.menu.order    | number  | no       | Defines the order in which menu items will be displayed                                                                                                                           |
+| params.menu.breadcrumbLevel | number | yes | Defines the elements order in the breadcrumb | 
 | api                  | Object  | yes      | Object that defines api parameters for the component                                                                                                                              |
 | api.endpoit          | string  | yes      | Endpoint                                                                                                                                                                                             |
 | api.fixedQueryParam  | string  | no       | Available only for type list, to define a fixed filter to apply to the GET request of elements that will populate the list
