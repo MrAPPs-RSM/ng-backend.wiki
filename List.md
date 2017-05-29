@@ -17,6 +17,27 @@
 | table.columns       | Array   | yes      | Structure of the table columns                      |
 | table.columns[KEY]  | string  | yes      | Key name of the field                               |
 
+**Action styles**
+
+For every action (add, edit, delete) you can define a style of the button and the icon inside it.
+Example:
+
+```json
+{
+  "actions": {
+    "position": "right",
+    "edit": {
+      "enable": true,
+      "path": "castelli/edit",
+      "style": {
+        "button": "btn-info",
+        "icon": "fa fa-info-circle"
+      }
+    }
+  }
+}
+```
+
 **Column params**
 
 | Name                       | Type                     | Required | Description                                                                                                                                            |
