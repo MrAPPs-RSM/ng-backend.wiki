@@ -85,15 +85,7 @@ Example
          "columns": {
             "active": {
                "title": "Active",
-               "type": "boolean",
-               "filter": {
-                 "type": "checkbox",
-                 "config": {
-                   "true": "(bool)1",
-                   "false": "(bool)0",
-                   "resetText": "reset"
-                }
-              },
+               "type": "boolean"
             },
             "age": {
                "title": "Age",
