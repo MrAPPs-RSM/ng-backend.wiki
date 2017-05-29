@@ -458,7 +458,6 @@ For file upload, we have to define some options
 | options.api               | Object  | yes      | Api object for upload/delete files                             |
 | options.api.upload        | string  | yes      | Full url to call for upload files to server                    |
 | options.api.delete        | string  | yes      | Full url to call for delete files from server                  |
-| options.allowDrop         | boolean | yes      | If set to true, drag&drop will be enabled                      |
 | options.multiple          | boolean | yes      | Define if multiple files can be selected                       |
 | options.labels            | Object  | no      | Labels options                                                  |
 
@@ -486,7 +485,6 @@ Example:
       "delete": "/delete"
     },
     "multiple": true,
-    "allowDrop": false,
     "labels": {
       "dragDropMessage": "Drag & drop files here",
       "selectMessage": "or select files",
