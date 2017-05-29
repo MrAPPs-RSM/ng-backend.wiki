@@ -17,7 +17,8 @@ Here are the possible options
 | params.menu.expanded | boolean | no       | Only if type = **group**, defines if the sub-menu of the group must be expanded when page loads                                                                                   |
 | params.menu.order    | number  | no       | Defines the order in which menu items will be displayed                                                                                                                           |
 | api                  | Object  | yes      | Object that defines api parameters for the component                                                                                                                              |
-| api.name             | string  | yes      | Api name defined in app.config.ts                                                                                                                                                 |
+| api.endpoit          | string  | yes      | Endpoint                                                                                                                                                                                             |
+| api.fixedQueryParam  | string  | no       | Available only for type list, to define a fixed filter to apply to the GET request of elements that will populate the list
 
 Example:
 
@@ -63,7 +64,7 @@ Example:
                 "sidebar": true
               },
               "api": {
-                "name": "users"
+                "endpoint": "users"
               }
             }
           },
@@ -76,7 +77,7 @@ Example:
                 "sidebar": true
               },
               "api": {
-                "name": "users"
+                "endpoint": "users"
               }
             }
           },
@@ -89,7 +90,7 @@ Example:
                 "sidebar": false
               },
               "api": {
-                "name": "users"
+                "endpoint": "users"
               }
             }
           }
