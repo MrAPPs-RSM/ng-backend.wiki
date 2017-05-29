@@ -80,7 +80,7 @@ When creating a textarea input, is possible to define if it will be a rich text 
 
 | Name            | Type    | Required | Description                                                         |
 |-----------------|---------|----------|---------------------------------------------------------------------|
-| options         | Object  | yes      | Options object                                                      |
+| options         | Object  | no       | Options object                                                      |
 | options.tinyMce | boolean | no       | If set to true it will create a rich text editor as a textarea      |
 | options.rows    | number  | no       | Rows of the textarea (it works only if **tinyMce** option is false) |
 | options.cols    | number  | no       | Cols of the textarea (it works only if **tinyMce** option is false) |
