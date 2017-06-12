@@ -4,48 +4,20 @@
 
 The first step, is to define some configuration in the file *src/app.config.ts*, like the base API url, and the environment (dev, prod) of your application.
 
+**Note**: the *baseFilesUrl* it's necessary only if somewhere in your backend you will need to upload files to the server. It must be an endpoint where to see static files (like images, pdf ...)
+
 Example: 
 ```typescript
 export let config = {
     env: 'dev',
     api: {
         dev: {
-            baseUrl: 'http://beta.json-generator.com/api/json/get/'
+            baseFilesUrl: 'http://192.168.10.142:5555/files/output/',
+            baseUrl: 'http://192.168.10.142:5555/api/'
         },
         prod: {
-            baseUrl: 'api/backend/'
-        }
-    }
-};
-```
-Then, you can start defining your api endpoints that the pages you will create later must call (based on your environment) 
-They must be defined with the following structure:
- 
-```json
-{
-  "name": "endpoint"
-}
-```
-
-Example:
-
-```typescript
-export let config = {
-    env: 'dev',
-    api: {
-        dev: {
-            baseUrl: 'http://beta.json-generator.com/api/json/get/',
-            api: {
-                setup: 'E1utOUgTG',
-                users: '4yHf-YBTz',
-            }
-        },
-        prod: {
-            baseUrl: 'api/backend/',
-            api: {
-                setup: 'setup',
-                users: 'users'
-            }
+            baseFilesUrl: 'http://www.webservice.com/files/',
+            baseUrl: 'http://www.webservice.com/api/'
         }
     }
 };
