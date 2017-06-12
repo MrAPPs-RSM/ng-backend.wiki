@@ -504,7 +504,11 @@ For list_details type, we have to define some options
 
 | Name                  | Type   | Required | Description                                                                                                            |
 |-----------------------|--------|----------|------------------------------------------------------------------------------------------------------------------------|
-| options               | Object | yes      | List details options                                                                                                   |
+| options               | Object | yes      | List details options        
+| options.labels          | Object         | no       | Labels                     
+| options.labels.add      | string         | no       | Label for add button 
+| options.labels.confirm  | string         | no       | Label for confirm button   
+| options.labels.dismiss  | string         | no       | Label for dismiss button                                                                                         |
 | options.noDataMessage | string | no       | Label when list is empty                                                                                               |
 | options.actionsTitle  | string | no       | Label for actions column                                                                                               |
 | options.columns       | Object | yes      | Object that defines the columns of the table (max 2 fields) Params are the same as defined in [list](#listColumns) |
@@ -541,6 +545,11 @@ Example:
   "options": {
     "noDataMessage": "No friend selected",
     "actionsTitle": "Actions",
+    "labels": {
+      "add": "Add",
+      "confirm": "Confirm",
+      "dismiss": "Dismiss"
+    },
     "columns": {
       "id": {
         "type": "number",
