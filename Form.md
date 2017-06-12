@@ -605,7 +605,7 @@ The calendar component, allows to create default (pre-defined) events for dates.
 | options.select     | Object         | no       | Calendar select event options                                                             
 | select.values      | Array | string | yes      | Array or string (full url to retrieve data) that contains the options list for the select  |
 | select.multiple    | boolean        | yes      | Defines if select can be multiple or not                                                   
-| select.placeholder | string         | no       | Placeholder                                                                                
+| select.placeholder | string         | no       | Placeholder                                                                    
    
 **Colors**
 
