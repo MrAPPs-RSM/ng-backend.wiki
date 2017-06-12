@@ -456,8 +456,8 @@ For file upload, we have to define some options
 |---------------------------|---------|----------|----------------------------------------------------------------|
 | options                   | Object  | yes      | File upload options                                            |
 | options.api               | Object  | yes      | Api object for upload/delete files                             |
-| options.api.upload        | string  | yes      | Full url to call for upload files to server                    |
-| options.api.delete        | string  | yes      | Full url to call for delete files from server                  |
+| options.api.upload        | string  | yes      | Endpoint to call for upload files to server                    |
+| options.api.delete        | string  | yes      | Endpoint to call for delete files from server                  |
 | options.multiple          | boolean | yes      | Define if multiple files can be selected                       |
 | options.labels            | Object  | no      | Labels options                                                  |
 
@@ -481,13 +481,13 @@ Example:
   },
   "options": {
     "api": {
-      "upload": "/upload",
-      "delete": "/delete"
+      "upload": "upload",
+      "delete": "delete"
     },
     "multiple": true,
     "labels": {
-      "dragDropMessage": "Drag & drop files here",
-      "selectMessage": "or select files",
+      "dragDrop": "Drag & drop files here",
+      "select": "or select files",
       "uploadedFiles": "File caricati"
     }
   }
