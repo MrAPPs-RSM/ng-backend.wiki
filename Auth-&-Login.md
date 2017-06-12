@@ -8,7 +8,7 @@ Example of a basic username/password login configuration:
 ```typescript
 auth: {
         config: {
-            title: 'SM-Differenzia',
+            title: 'Ng2Backend',
             api: 'persons/login'
         },
         fields: [
