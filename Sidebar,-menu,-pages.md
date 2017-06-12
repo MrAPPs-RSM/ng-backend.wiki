@@ -20,6 +20,7 @@ Here are the possible options
 | api                  | Object  | yes      | Object that defines api parameters for the component                                                                                                                              |
 | api.endpoit          | string  | yes      | Endpoint                                                                                                                                                                                             |
 | api.fixedQueryParam  | string  | no       | Available only for type list, to define a fixed filter to apply to the GET request of elements that will populate the list
+| api.filter           | string  | no       | Available only for type form in edit mode and **Loopback** web service, useful to define a filter that loopback will apply to the query for retrieving data from the defined endpoint
 
 Example:
 
@@ -91,7 +92,8 @@ Example:
                 "sidebar": false
               },
               "api": {
-                "endpoint": "users"
+                "endpoint": "users",
+                "filter": "{\"include\": \"message\"}"
               }
             }
           }
