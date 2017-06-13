@@ -1,5 +1,5 @@
-As you probably noticed, in **src/app.config.ts**, there was a *setup* api declared. This endpoint is required as it will be the first api call that the app will do. It's also the JSON where all your custom pages will be defined.
-
+To start generating the admin panel, you must create an endpoint called **setup** (example: *www.webservice.com/api/setup*).
+It will be the first api call that the app will do.
 Here are the possible options
 
 **Options**
@@ -18,7 +18,7 @@ Here are the possible options
 | params.menu.order    | number  | no       | Defines the order in which menu items will be displayed                                                                                                                           |
 | params.menu.breadcrumbLevel | number | yes | Defines the elements order in the breadcrumb | 
 | api                  | Object  | yes      | Object that defines api parameters for the component                                                                                                                              |
-| api.endpoit          | string  | yes      | Endpoint                                                                                                                                                                                             |
+| api.endpoint          | string  | yes      | Endpoint                                                                                                                                                                                             |
 | api.fixedQueryParam  | string  | no       | Available only for type list, to define a fixed filter to apply to the GET request of elements that will populate the list
 | api.filter           | string  | no       | Available only for type form in edit mode and **Loopback** web service, useful to define a filter that loopback will apply to the query for retrieving data from the defined endpoint
 
