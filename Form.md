@@ -313,13 +313,14 @@ Example:
 
 ### Select
 
+**WORKS ONLY FOR SINGLE SELECT, FOR MULTIPLE SELECT PLEASE USE THE COMPONENT LIST_DETAILS**
+
 *Type* : **select**
 
 | Name     | Type       | Required | Description                                                                  |
 |----------|------------|----------|------------------------------------------------------------------------------|
 | options  | **string** | yes      | Data endpoint (full url) to call to retrieve data to populate select options |
 | options  | **Array**  | yes      | Array that contains the select options                                       |
-| multiple | boolean    | yes      | Defines if multiple choice is available or not                               |
 
 
 For the options of the select, we have to define the **options.data** key, it can be an *Array* or a *string* that defines the data endpoint to retrieve the options.
@@ -361,7 +362,6 @@ Example:
 			"text": "Marseille"
 		}
 	],
-	"multiple": false,
 	"validators": {
 		"required": true
 	}
