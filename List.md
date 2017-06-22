@@ -1,21 +1,23 @@
 **Table params**
 
-| Name                  | Type    | Required | Description                                         |
-|-----------------------|---------|----------|-----------------------------------------------------|
-| table                 | Object  | yes      | Table object that defines its structure             |
-| table.actions         | Object  | yes      | Actions object that defines table possible actions  |
-| actions.columnTitle   | string  | yes      | Column title                                        |
-| actions.position      | string  | yes      | Defines where to show table actions (left or right) |
-| actions.add           | Object  | yes      | Object for add config                               |
-| actions.add.enable    | boolean | yes      | Enable/disable add action                           |
-| actions.add.path      | string  | yes      | Path to add component                               |
-| actions.edit          | Object  | yes      | Object for edit config                              |
-| actions.edit.enable   | boolean | yes      | Enable/disable add action                           |
-| actions.edit.path     | string  | yes      | Path to edit component                              |
-| actions.delete        | Object  | yes      | Object for delete config                            |
-| actions.delete.enable | boolean | yes      | Enable/disable delete action                        |
-| table.columns       | Array   | yes      | Structure of the table columns                      |
-| table.columns[KEY]  | string  | yes      | Key name of the field                               |
+| Name                     | Type    | Required | Description                                         |
+|--------------------------|---------|----------|-----------------------------------------------------|
+| table                    | Object  | yes      | Table object that defines its structure             |
+| table.noDataMessage      | string  | no       | Message displayed when no records are found         |
+| table.paginationPosition | string  | no       | Pagination position ('top', 'bottom', 'top&bottom') |
+| table.actions            | Object  | yes      | Actions object that defines table possible actions  |
+| actions.columnTitle      | string  | yes      | Column title                                        |
+| actions.position         | string  | yes      | Defines where to show table actions (left or right) |
+| actions.add              | Object  | yes      | Object for add config                               |
+| actions.add.enable       | boolean | yes      | Enable/disable add action                           |
+| actions.add.path         | string  | yes      | Path to add component                               |
+| actions.edit             | Object  | yes      | Object for edit config                              |
+| actions.edit.enable      | boolean | yes      | Enable/disable add action                           |
+| actions.edit.path        | string  | yes      | Path to edit component                              |
+| actions.delete           | Object  | yes      | Object for delete config                            |
+| actions.delete.enable    | boolean | yes      | Enable/disable delete action                        |
+| table.columns            | Array   | yes      | Structure of the table columns                      |
+| table.columns[KEY]       | string  | yes      | Key name of the field                               |
 
 **Action styles**
 
