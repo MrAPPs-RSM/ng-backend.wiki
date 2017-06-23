@@ -3,8 +3,8 @@
 | Name                     | Type    | Required | Description                                         |
 |--------------------------|---------|----------|-----------------------------------------------------|
 | table                    | Object  | yes      | Table object that defines its structure             |
+| table.messages           | Object  | no       | Messages that will replace default text for modals, toasts, buttons etc...  |
 | table.enableDrag         | boolean | no       | Define if drag&drop sorting must be enabled         |
-| table.noDataMessage      | string  | no       | Message displayed when no records are found         |
 | table.paginationPosition | string  | no       | Pagination position ('top', 'bottom', 'top&bottom') |
 | table.actions            | Object  | yes      | Actions object that defines table possible actions  |
 | actions.columnTitle      | string  | yes      | Column title                                        |
@@ -23,8 +23,21 @@
 | table.columns            | Array   | yes      | Structure of the table columns                      |
 | table.columns[KEY]       | string  | yes      | Key name of the field                               |
 
+### Messages
 
-**Drag&Drop sorting**
+**Possible messages configuration for list**
+
+| Name            | Type    | Default | Description                                                                                                                                                                       |
+|-----------------|---------|-----------------------|----------------------------------------------------|
+| noData          | string  | 'No data found'       | Message displayed when no records are found        |
+| modalTitle      | string  | 'Confirm action'      | After save modal title for confirm the action      |  
+| modalBody       | string  | 'Are you sure'        | After save modal body for confirm the action       |
+| modalConfirm    | string  | 'Confirm'             | Modal confirm button text                          |
+| modalDismiss    | string  | 'Dismiss'             | Modal dismiss button text                          |
+| success         | string  | 'Operation completed' | Toast message after correct submit                 |
+| fail            | string  | SERVER_ERR_RESPONSE   | Toast message after failed submit                  |
+
+### Drag&Drop sorting
 
 If you enable the *enableDrag* option, you have also to define a route in the *api* key of list params, called **sortEndpoint**, when row drop is triggered, the list will make a PATCH request to that endpoint, passing two parameters in JSON body: 
 
@@ -38,7 +51,7 @@ If you enable the *enableDrag* option, you have also to define a route in the *a
 **oldIndex** is the actual index of the moved row, **newIndex** is the new position of that row.
 
 
-**Action styles**
+### Action styles**
 
 For every action (add, edit, delete) you can define a style of the button and the icon inside it.
 Example:
