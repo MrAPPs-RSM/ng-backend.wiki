@@ -23,6 +23,20 @@
 | table.columns            | Array   | yes      | Structure of the table columns                      |
 | table.columns[KEY]       | string  | yes      | Key name of the field                               |
 
+### Item page title 
+
+When edit or custom action is triggered, a component will be loaded (usually a form) and render data of the clicked row. To customize the title of this component page (default: "Page title **ITEM_ID**"), is possible to define a *:title* url parameter in the **path** of the action, and then define the which list field must be the title, setting a **titleField** param. Example:
+
+```json
+"edit": {
+  "enable": true,
+  "path": "edit/:id/:title",
+  "titleField": "name"
+}
+```
+
+In this case, the **name** column of the clicked row will be the title of the edit page.
+
 ### Messages
 
 **Possible messages configuration for list**
@@ -63,7 +77,7 @@ Example:
     "position": "right",
     "edit": {
       "enable": true,
-      "path": "castelli/edit",
+      "path": "castelli/edit/:id",
       "style": {
         "button": "btn-info",
         "icon": "fa fa-info-circle"
@@ -132,7 +146,8 @@ Example
         },
         "edit": {
           "enable": true,
-          "path": "edit"
+          "path": "edit/:id/:title",
+          "titleField": "name"
         },
         "add": {
           "enable": true,
@@ -142,7 +157,7 @@ Example
           "enable": true,
           "path": "a/cool/path/:id", // yes, the id will be replaced with the select row item id
           "style": {
-            "icon": "fa-calendar",
+            "icon": "fa-icon",
             "button": "btn-info"
           }
         },
