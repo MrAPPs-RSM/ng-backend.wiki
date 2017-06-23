@@ -3,6 +3,7 @@
 | Name                     | Type    | Required | Description                                         |
 |--------------------------|---------|----------|-----------------------------------------------------|
 | table                    | Object  | yes      | Table object that defines its structure             |
+| table.enableDrag         | boolean | no       | Define if drag&drop sorting must be enabled         |
 | table.noDataMessage      | string  | no       | Message displayed when no records are found         |
 | table.paginationPosition | string  | no       | Pagination position ('top', 'bottom', 'top&bottom') |
 | table.actions            | Object  | yes      | Actions object that defines table possible actions  |
@@ -16,8 +17,26 @@
 | actions.edit.path        | string  | yes      | Path to edit component                              |
 | actions.delete           | Object  | yes      | Object for delete config                            |
 | actions.delete.enable    | boolean | yes      | Enable/disable delete action                        |
+| actions.custom           | Object  | yes      | Object for custom button in list actions            |
+| actions.custom.enable    | boolean | yes      | Enable/disable custom action                        |
+| actions.custom.path      | string  | yes      | Path to custom component                            |
 | table.columns            | Array   | yes      | Structure of the table columns                      |
 | table.columns[KEY]       | string  | yes      | Key name of the field                               |
+
+
+**Drag&Drop sorting**
+
+If you enable the *enableDrag* option, you have also to define a route in the *api* key of list params, called **sortEndpoint**, when row drop is triggered, the list will make a PATCH request to that endpoint, passing two parameters in JSON body: 
+
+```json
+{
+  "oldIndex": 2,
+  "newIndex": 0
+}
+```
+
+**oldIndex** is the actual index of the moved row, **newIndex** is the new position of that row.
+
 
 **Action styles**
 
