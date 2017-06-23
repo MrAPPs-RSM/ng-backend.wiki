@@ -1,10 +1,25 @@
 **Form params**
 
-| Name                 | Type    | Required | Description                                                                                                                                                                       |
-|----------------------|---------|----------|-------------------------------------------------------------|
-| fields               | Array   | yes      | Array that contains all the fields that the form must render|
-| options              | Object  | no       | Basic options of the form                                   | 
-| options.submitLabel  | string  | no       | Label of the submit button of the form (default: "Save"     |  
+| Name                          | Type    | Required | Description                                                                                                                                                                       |
+|-------------------------------|---------|----------|-----------------------------------------------------------|
+| fields                        | Array   | yes      | Array that contains the fields that the form must render  |
+| options                       | Object  | no       | Basic options of the form                                 |
+| options.submit                | Object  | no       | Submit button options                                     |
+| options.submit.label          | string  | no       | Submit button label (default: 'Save')                     |
+| options.submit.redirectAfter  | string  | no       | Path to redirect after form submission                    |
+| options.messages              | Object  | no       | Messages that will replace default text for modals, toasts, buttons etc...  |
+
+**Possible messages configuration for form**
+
+| Name            | Type    | Default | Description                                                                                                                                                                       |
+|-----------------|---------|-----------------------|----------------------------------------------------|
+| modalTitle      | string  | 'Confirm action'      | After save modal title for confirm the action      |  
+| modalBody       | string  | 'Are you sure'        | After save modal body for confirm the action       |
+| modalConfirm    | string  | 'Confirm'             | Modal confirm button text                          |
+| modalDismiss    | string  | 'Dismiss'             | Modal dismiss button text                          |
+| success         | string  | 'Operation completed' | Toast message after correct submit                 |
+| fail            | string  | SERVER_ERR_RESPONSE   | Toast message after failed submit                  |
+
 
 **Field params**   
 
