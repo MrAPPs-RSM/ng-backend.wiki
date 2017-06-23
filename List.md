@@ -30,6 +30,7 @@
 | Name            | Type    | Default | Description                                                                                                                                                                       |
 |-----------------|---------|-----------------------|----------------------------------------------------|
 | noData          | string  | 'No data found'       | Message displayed when no records are found        |
+| dragError       | string  | 'Error while sorting' | Message displayed when sort api call fails         |
 | modalTitle      | string  | 'Confirm action'      | After save modal title for confirm the action      |  
 | modalBody       | string  | 'Are you sure'        | After save modal body for confirm the action       |
 | modalConfirm    | string  | 'Confirm'             | Modal confirm button text                          |
@@ -98,70 +99,69 @@ Example
 
 ```json
 {
-   "path": "list",
-   "type": "list",
-   "params": {
-      "menu": {
-         "title": "Users list",
-         "sidebar": true
+  "path": "list",
+  "type": "list",
+  "params": {
+    "menu": {
+      "title": "My cool list",
+      "sidebar": true,
+      "breadcrumbLevel": 1
+    },
+    "api": {
+      "endpoint": "listData",
+      "sortEndpoint": "listData/sort"
+    },
+    "table": {
+      "messages": {
+        "noData": "No records found",
+        "dragError": "Errore while sorting",
+        "delete": {
+          "modalTitle": "Delete item ",
+          "modalBody": "Do you want to confirm?",
+          "modalConfirm": "Ok",
+          "modalDismiss": "No",
+          "success": "Item deleted successfully",
+          "fail": "Can't delete item"
+        }
       },
-      "api": {
-         "name": "users"
+      "enableDrag": true,
+      "actions": {
+        "position": "right",
+        "delete": {
+          "enable": true
+        },
+        "edit": {
+          "enable": true,
+          "path": "edit"
+        },
+        "add": {
+          "enable": true,
+          "path": "create"
+        },
+        "custom": {
+          "enable": true,
+          "path": "a/cool/path/:id", // yes, the id will be replaced with the select row item id
+          "style": {
+            "icon": "fa-calendar",
+            "button": "btn-info"
+          }
+        },
+        "columnTitle": "Azioni"
       },
-      "table": {
-         "actions": {
-            "columnTitle": "Actions",
-            "add": true,
-            "edit": true,
-            "delete": true,
-            "position": "right"
-         },
-         "columns": {
-            "active": {
-               "title": "Active",
-               "type": "boolean"
-            },
-            "age": {
-               "title": "Age",
-               "type": "number",
-               "filter": false
-            },
-            "username": {
-               "title": "Username",
-               "type": "string"
-            },
-            "email": {
-               "title": "E-mail",
-               "type": "string"
-            },
-            "lastName": {
-               "title": "Last Name",
-               "type": "string",
-               "filter": {
-                  "type": "list",
-                  "config": {
-                     "selectText": "Select last name...",
-                     "dataEndpoint": "http://beta.json-generator.com/api/json/get/4yhx6nC6z"
-                  }
-               }
-            },
-            "firstName": {
-               "title": "First Name",
-               "type": "string",
-               "filter": {
-                  "type": "list",
-                  "config": {
-                     "selectText": "Select...",
-                     "dataEndpoint": "http://beta.json-generator.com/api/json/get/4JAQ2206z"
-                  }
-               }
-            },
-            "id": {
-               "title": "ID",
-               "type": "number"
-            }
-         }
+      "columns": {
+        "id": {
+          "title": "ID",
+          "type": "number",
+          "width": "10%",
+          "sort": false // When drag&drop is enabled, is better to disable column sort for all the fields
+        },
+        "name": {
+          "title": "Name",
+          "type": "string",
+          "sort": false
+        }
       }
-   }
+    }
+  }
 }
 ```
