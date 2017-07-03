@@ -10,9 +10,9 @@ It's possibile to render some standard dashboard components, like charts, stats 
 | config | Object | yes      | Component configuration, that changes for every different type |
 
 
-### PieCharts
+### Simple stats
 
-*Type*: **pieCharts**
+*Type*: **simpleStats**
 
 | Name         | Type  | Required | Description       |
 |--------------|-------|----------|-------------------|
@@ -23,9 +23,16 @@ Every item must respect the following structure:
 ```json
 {
   "title": "Active users",
-  "stats": "200/290",
-  "percentage": 70,
+  "stats": "/endpoint/to/retrieve/data",
   "icon": "fa fa-users"
+}
+```
+
+*Note*: the stats field can be an endpoint that returns a string, or a JSON like the following
+
+```json
+{
+  "data": "whatever"
 }
 ```
 
