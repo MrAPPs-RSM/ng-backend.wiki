@@ -19,7 +19,8 @@
 | actions.delete.enable    | boolean | yes      | Enable/disable delete action                        |
 | actions.custom           | Object  | yes      | Object for custom button in list actions            |
 | actions.custom.enable    | boolean | yes      | Enable/disable custom action                        |
-| actions.custom.path      | string  | yes      | Path to custom component                            |
+| actions.custom.path       | string  | no      | Path to custom component                            |
+| actions.custom.apiEndpoint| string  | no      | Endpoint to call at button click                    |
 | table.columns            | Array   | yes      | Structure of the table columns                      |
 | table.columns[KEY]       | string  | yes      | Key name of the field                               |
 
