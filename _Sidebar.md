@@ -1,6 +1,6 @@
 * ### [**Home**](https://github.com/MrAPPs-RSM/ng-backend/wiki)
 * ### [**Setup**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Setup)
-* ### [**Login**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Login)
+* ### [**Login**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Auth&Login)
 
 ***
 
