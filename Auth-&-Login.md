@@ -7,32 +7,32 @@ Example of a basic username/password login configuration:
 
 ```json
 {
-    title: 'MrShop - Backend',
-    setupEndpoint: 'setup',
-    auth: {
-        config: {
-            api: 'persons/login'
-        },
-        fields: [
-            {
-                key: 'username',
-                type: 'text',
-                label: 'Username',
-                placeholder: 'Username',
-                validators: {
-                    required: true
-                }
-            },
-            {
-                key: 'password',
-                type: 'password',
-                label: 'Password',
-                placeholder: 'Password',
-                validators: {
-                    required: true
-                }
-            }
-        ]
-    }
+  "title": "MrShop - Backend",
+  "setupEndpoint": "setup",
+  "auth": {
+    "config": {
+      "api": "persons/login"
+    },
+    "fields": [
+      {
+        "key": "username",
+        "type": "text",
+        "label": "Username",
+        "placeholder": "Username",
+        "validators": {
+          "required": true
+        }
+      },
+      {
+        "key": "password",
+        "type": "password",
+        "label": "Password",
+        "placeholder": "Password",
+        "validators": {
+          "required": true
+        }
+      }
+    ]
+  }
 }
 ```
