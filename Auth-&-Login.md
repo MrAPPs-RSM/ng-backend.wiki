@@ -5,10 +5,12 @@ Fields can be defined in the same way as [form fields](https://github.com/MrAPPs
 
 Example of a basic username/password login configuration:
 
-```typescript
-auth: {
+```json
+{
+    title: 'MrShop - Backend',
+    setupEndpoint: 'setup',
+    auth: {
         config: {
-            title: 'Ng2Backend',
             api: 'persons/login'
         },
         fields: [
@@ -27,10 +29,10 @@ auth: {
                 label: 'Password',
                 placeholder: 'Password',
                 validators: {
-                    required: true,
-                    minLength: 4
+                    required: true
                 }
             }
         ]
     }
+}
 ```
