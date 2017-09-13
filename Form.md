@@ -334,8 +334,8 @@ Example:
 
 | Name     | Type       | Required | Description                                                                  |
 |----------|------------|----------|------------------------------------------------------------------------------|
-| options  | **string** | yes      | Data endpoint (full url) to call to retrieve data to populate select options |
-| options  | **Array**  | yes      | Array that contains the select options                                       |
+| values  | **string** | yes      | Data endpoint (full url) to call to retrieve data to populate select options |
+| values  | **Array**  | yes      | Array that contains the select options                                       |
 
 
 For the options of the select, we have to define the **options.data** key, it can be an *Array* or a *string* that defines the data endpoint to retrieve the options.
@@ -359,7 +359,7 @@ Example:
 	"label": "Select a city",
 	"placeholder": "No city selected",
 	"class": "col-sm-12",
-	"options": [
+	"values": [
 		{
 			"id": 1,
 			"text": "Amsterdam"
