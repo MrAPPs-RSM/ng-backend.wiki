@@ -7,7 +7,9 @@
 | options.submit                | Object  | no       | Submit button options                                     |
 | options.submit.label          | string  | no       | Submit button label (default: 'Save')                     |
 | options.submit.redirectAfter  | string  | no       | Path to redirect after form submission                    |
+| options.submit.response       | string  | no       | Type of response (Eg: 'terminal')                         |
 | options.messages              | Object  | no       | Messages that will replace default text for modals, toasts, buttons etc...  |
+
 
 **Possible messages configuration for form**
 
@@ -328,8 +330,6 @@ Example:
 
 ### Select
 
-**WORKS ONLY FOR SINGLE SELECT, FOR MULTIPLE SELECT PLEASE USE THE COMPONENT LIST_DETAILS**
-
 *Type* : **select**
 
 | Name     | Type       | Required | Description                                                                  |
@@ -356,6 +356,7 @@ Example:
 {
 	"type": "select",
 	"key": "select",
+        "multiple": true,
 	"label": "Select a city",
 	"placeholder": "No city selected",
 	"class": "col-sm-12",
