@@ -58,6 +58,9 @@ Every type has the default options of the above table, and for some types it's p
 * [**List details**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#list-details)
 * [**Calendar**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#calendar)
 
+No input types:
+
+* [**Divider**](https://github.com/MrAPPs-RSM/ng-backend/wiki/Form#divider)
 
 
 
@@ -684,5 +687,24 @@ Example:
   "type": "calendar",
   "label": "Calendar"
 }
+```
+
+***
+
+### Divider
+
+*Type* : **divider**
+
+Simple divider with icon (optional), title (optional), and text (optional).
+
+Example:
+
+```json
+{
+    "type": "divider",
+    "title": "Info",
+    "icon": "fa fa-info-circle",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit..."
+},
 ```
 
